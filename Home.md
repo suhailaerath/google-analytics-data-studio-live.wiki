@@ -8,5 +8,5 @@ The wiki will be updated soon....
 For more details contact us...
 
 
-Used in [Malayalam News](https://www.madhyamam.com)
+Used in Best [Malayalam News](https://www.madhyamam.com)
 
