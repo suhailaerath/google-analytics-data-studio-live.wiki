@@ -8,5 +8,5 @@ For more details contact us...
 
 +91-9567326065
 
-Used in NO.1 [Malayalam News](https://www.madhyamam.com/latest-news) site and NO.1 Gulf [Latest Malayalam News](https://www.madhyamam.com/latest-news) website
+Used in NO.1 [Malayalam News](https://www.madhyamam.com/latest-news) site and Gulf's NO.1 [Latest Malayalam News](https://www.madhyamam.com/latest-news) website
 
