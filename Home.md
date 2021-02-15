@@ -1,6 +1,6 @@
 Welcome to the google-analytics-data-studio-live wiki!
 
-This Script is used for connecting google analytics data to google data studio for live monitoring live pages, best to use for an [SEO Agency](https://codedefence.in/services/seo/).
+This Script is used for connecting google analytics data to google data studio for live monitoring live pages, best to use for an [TOP SEO Agency in Kerala](https://codedefence.in/services/seo/).
 
 The wiki will be updated soon...
 
