@@ -10,6 +10,6 @@ For more details contact us...
 
 Used in NO.1 [Malayalam News](https://www.madhyamam.com/) site and Gulf's NO.1 [Malayalam News Website](https://www.madhyamam.com/gulf)
 
-Read [Kerala Malayalam News ](https://www.madhyamam.com/kerala)
+[Read Kerala News in Malayalam ](https://www.madhyamam.com/kerala)
 
 [Top Tour and travel agency in calicut](http://goliveholidays.com/)
